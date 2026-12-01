@@ -1,7 +1,7 @@
 {
   "name": "astro-theme-tore",
   "type": "module",
-  "version": "2.0.0",
+  "version": "2.0.1",
   "description": "A modern, feature-rich Astro theme for blogs and portfolios with i18n support",
   "keywords": [
     "astro",

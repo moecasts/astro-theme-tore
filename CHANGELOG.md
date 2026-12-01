@@ -5,6 +5,16 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [2.0.1] - 2026-12-02
+
+### Added
+
+- Basic Markdown features demo post (`src/content/posts/basic-markdown-features.md`)
+
+### Fixed
+
+- Wrap Markdown tables in a horizontally scrollable container (`.table-wrapper` via `src/lib/rehype-table-wrapper.ts`) and add CSS fallback in `src/styles/prose.css` so wide tables display scrollbars instead of being clipped
+
 ## [2.0.0] - 2026-12-02
 
 ### Added
@@ -77,5 +87,6 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Environment variables example
 - Code of conduct
 
+[2.0.1]: https://github.com/moecasts/astro-theme-tore/compare/v2.0.0...v2.0.1
 [2.0.0]: https://github.com/moecasts/astro-theme-tore/compare/v1.0.0...v2.0.0
 [1.0.0]: https://github.com/moecasts/astro-theme-tore/releases/tag/v1.0.0
