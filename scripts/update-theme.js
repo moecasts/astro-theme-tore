@@ -23,7 +23,7 @@ async function main() {
       { src: 'src/components/', dest: 'src/components/', delete: true },
       { src: 'src/config/theme.ts', dest: 'src/config/theme.ts', delete: false },
       { src: 'src/hooks/', dest: 'src/hooks/', delete: true },
-      { src: 'src/content/config.ts', dest: 'src/content/config.ts', delete: false },
+      { src: 'src/content.config.ts', dest: 'src/content.config.ts', delete: false },
       { src: 'src/layouts/', dest: 'src/layouts/', delete: true },
       { src: 'src/lib/', dest: 'src/lib/', delete: true },
       { src: 'src/pages/', dest: 'src/pages/', delete: true },

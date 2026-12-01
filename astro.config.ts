@@ -1,11 +1,12 @@
 // @ts-check
 
+import { unified } from '@astrojs/markdown-remark';
 import mdx from '@astrojs/mdx';
 import react from '@astrojs/react';
 import sitemap from '@astrojs/sitemap';
 import compress from '@playform/compress';
 import tailwindcss from '@tailwindcss/vite';
-import AstroPWA from '@vite-pwa/astro';
+import { AstroPWAIntegration as AstroPWA } from '@vite-pwa/astro';
 import { defineConfig } from 'astro/config';
 import pagefind from 'astro-pagefind';
 import reactI18next from 'astro-react-i18next';
@@ -87,16 +88,18 @@ export default defineConfig({
       type: 'shiki',
       excludeLangs: ['mermaid', 'math'],
     },
-    remarkPlugins: [remarkMath, remarkDirective, remarkMedia],
-    rehypePlugins: [
-      rehypeMathjax,
-      [
-        rehypeMermaid,
-        {
-          strategy: 'img-svg',
-        },
+    processor: unified({
+      remarkPlugins: [remarkMath, remarkDirective, remarkMedia],
+      rehypePlugins: [
+        rehypeMathjax,
+        [
+          rehypeMermaid,
+          {
+            strategy: 'img-svg',
+          },
+        ],
       ],
-    ],
+    }),
   },
 
   // 禁用图片优化，直接使用原始图片
