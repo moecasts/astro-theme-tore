@@ -16,6 +16,7 @@ import remarkDirective from 'remark-directive';
 import remarkMath from 'remark-math';
 import { remarkMedia } from 'remark-media';
 import gritGrammar from './src/config/shiki/gritql.tmLanguage.json';
+import { rehypeTableWrapper } from './src/lib/rehype-table-wrapper';
 
 // Vite 插件来处理开发环境中的 pagefind 导入
 function pagefindDevPlugin() {
@@ -103,6 +104,7 @@ export default defineConfig({
     processor: unified({
       remarkPlugins: [remarkMath, remarkDirective, remarkMedia],
       rehypePlugins: [
+        rehypeTableWrapper,
         rehypeMathjax,
         [
           rehypeMermaid,
