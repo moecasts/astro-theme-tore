@@ -15,6 +15,7 @@ import rehypeMermaid from 'rehype-mermaid';
 import remarkDirective from 'remark-directive';
 import remarkMath from 'remark-math';
 import { remarkMedia } from 'remark-media';
+import gritGrammar from './src/config/shiki/gritql.tmLanguage.json';
 
 // Vite 插件来处理开发环境中的 pagefind 导入
 function pagefindDevPlugin() {
@@ -87,6 +88,17 @@ export default defineConfig({
     syntaxHighlight: {
       type: 'shiki',
       excludeLangs: ['mermaid', 'math'],
+    },
+    shikiConfig: {
+      langs: [
+        {
+          ...gritGrammar,
+          name: 'grit',
+          displayName: 'GritQL',
+          aliases: ['gritql'],
+          embeddedLangsLazy: ['javascript'],
+        },
+      ],
     },
     processor: unified({
       remarkPlugins: [remarkMath, remarkDirective, remarkMedia],
