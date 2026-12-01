@@ -5,6 +5,23 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [2.0.0] - 2026-12-02
+
+### Added
+
+- About page with configurable sections (`src/components/pages/about-page.tsx`, `src/pages/[...locale]/about.astro`) and documentation
+- Category filter support for blog index and category pages
+- Theme update script (`scripts/update-theme.js`)
+- Custom GritQL syntax highlighting grammar for Shiki (`src/config/shiki/gritql.tmLanguage.json`)
+
+### Changed
+
+- **Breaking**: Upgrade Astro to v7 (`7.4.13`) and core integrations (`@astrojs/mdx` v8, `@astrojs/react` v7, `@vite-pwa/astro` v2, `astro-pagefind` v2, `typescript` v6)
+- **Breaking**: Migrate Content Collections from legacy `src/content/config.ts` to Astro Content Layer API (`src/content.config.ts` with `glob` loader, `.id`, and `render(entry)`)
+- **Breaking**: Require Node.js `>=22.23.4` (CI updated to Node.js 24 and `ubuntu-24.04`)
+- Update `astro.config.ts` to configure remark/rehype plugins via `unified` markdown processor
+- Upgrade Biome to v2.6 (`biome.json`) and optimize index/pagination components
+
 ## [1.0.0] - 2025-01-20
 
 ### Added
@@ -60,38 +77,5 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Environment variables example
 - Code of conduct
 
----
-
-## Future Releases
-
-### [1.1.0] - Planned
-
-- [ ] Comment system integration
-- [ ] Newsletter subscription
-- [ ] Social sharing buttons
-- [ ] Related posts section
-- [ ] Table of contents for blog posts
-- [ ] Code syntax highlighting themes
-- [ ] More language translations
-
-### [1.2.0] - Planned
-
-- [ ] Analytics dashboard
-- [ ] Admin panel for content management
-- [ ] Image gallery component
-- [ ] Video embed support
-- [ ] Audio player component
-- [ ] Timeline component
-
-### [2.0.0] - Planned
-
-- [ ] Headless CMS integration
-- [ ] E-commerce features
-- [ ] User authentication
-- [ ] Member-only content
-- [ ] Advanced search filters
-- [ ] AI-powered content recommendations
-
----
-
+[2.0.0]: https://github.com/moecasts/astro-theme-tore/compare/v1.0.0...v2.0.0
 [1.0.0]: https://github.com/moecasts/astro-theme-tore/releases/tag/v1.0.0

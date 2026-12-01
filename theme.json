@@ -1,7 +1,7 @@
 {
   "name": "astro-theme-tore",
   "displayName": "Tore - Modern Astro Theme",
-  "version": "1.0.0",
+  "version": "2.0.0",
   "description": "A modern, feature-rich Astro theme for blogs and portfolios with internationalization support",
   "author": "Caster",
   "license": "MIT",
@@ -23,10 +23,10 @@
     "shadcn-ui"
   ],
   "engines": {
-    "node": ">=18.0.0",
-    "pnpm": ">=8.0.0"
+    "node": ">=22.23.4",
+    "pnpm": ">=10.0.0"
   },
-  "astroVersion": "^5.0.0",
+  "astroVersion": "^7.0.0",
   "features": [
     "i18n",
     "dark-mode",
